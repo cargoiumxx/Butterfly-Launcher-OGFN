@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ButterflyLauncher</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net6.0-windows7.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- code loads these by their original manifest names -->
+    <EmbeddedResource Include="Resources\Images\*.png" LogicalName="ButterflyLauncher.Resources.ButterflyLauncher_%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Resources\*.*" LogicalName="ButterflyLauncher.Resources.%(Filename)%(Extension)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2" HintPath="lib\Guna.UI2.dll" />
+    <Reference Include="SharpCompress" HintPath="lib\SharpCompress.dll" />
+    <Reference Include="Newtonsoft.Json" HintPath="lib\Newtonsoft.Json.dll" />
+    <Reference Include="AutoUpdater.NET" HintPath="lib\AutoUpdater.NET.dll" />
+    <Reference Include="System.Management" HintPath="lib\System.Management.dll" />
+  </ItemGroup>
+</Project>
